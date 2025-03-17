@@ -26,3 +26,4 @@ Building
 * build year
 * garage / parking space
 * elevator
+* basement
