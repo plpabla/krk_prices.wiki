@@ -15,7 +15,7 @@ Flat
 * _market_ (primary, secondary)
 * _ad type_ (private, business)
 * _ownership type_
-* availability (datetime)
+* _availability_ (now, 2025, 2026 and so on)
 
 Building
 * _district_
