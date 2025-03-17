@@ -19,8 +19,8 @@ Flat
 
 Building
 * _district_
-* location lat
-* location lon
+* location lat (calculated from address)
+* location lon (calculated from address)
 * _heating type_
 * number of floors
 * build year
